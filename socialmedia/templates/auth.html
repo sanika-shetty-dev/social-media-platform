@@ -1,0 +1,7 @@
+<h1>{{ title }}</h1>
+<form method="POST">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button>{{ title }}</button>
+</form>
+<a href="{% url 'login' %}">Login</a> | <a href="{% url 'register' %}">Register</a>
